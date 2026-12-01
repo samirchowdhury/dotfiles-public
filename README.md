@@ -55,6 +55,7 @@ These are used in normal mode (press `Esc` first):
 | Action | Keys |
 | --- | --- |
 | Fuzzy-search lines in the current buffer | `Ctrl+F` |
+| Copy current line (Normal mode) or selection (Visual mode) to system clipboard | Left `Option+Y` |
 | Hide/show Git diff highlights in the current buffer | `\gd` |
 | Preview the changed hunk under the cursor | `\gp` |
 | Next/previous changed hunk | `]c` / `[c` |
@@ -66,6 +67,8 @@ These are used in normal mode (press `Esc` first):
 | Next/previous search match | `n` / `N` |
 | Search for the word under the cursor | `*` / `#` |
 | Scroll down/up half a screen | `Ctrl+D` / `Ctrl+U` |
+
+Left `Option+Y` requires the vimrc's explicit `Esc`+`y` terminal-key definition for WezTerm; run `:source ~/.vimrc` to activate it in an existing Vim session.
 
 For fuzzy search, type to filter the lines, use the arrows to select one, and press `Enter` to jump to it. `Ctrl+F` replaces Vim's default full-page-forward shortcut.
 

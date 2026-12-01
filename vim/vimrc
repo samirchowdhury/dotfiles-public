@@ -63,6 +63,10 @@ nnoremap <silent> ]c :GitGutterNextHunk<CR>
 nnoremap <silent> [c :GitGutterPrevHunk<CR>
 
 nnoremap <silent> <C-f> :BLines<CR>
+" WezTerm sends Left Option+Y as Esc followed by y.
+execute "set <M-y>=\ey"
+nnoremap <silent> <M-y> "+yy
+xnoremap <silent> <M-y> "+y
 inoremap <M-Left> <C-o>b
 inoremap <M-Right> <C-o>w
 
