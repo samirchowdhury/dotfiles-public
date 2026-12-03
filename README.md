@@ -21,6 +21,8 @@ Similarly use a number followed by `w`,`b` or `h`, `l` to jump by words or chara
 | Switch to last active pane | — | `Ctrl+B`, then `;` |
 | Close WezTerm tab | `Cmd+W` | `Cmd+W` closes the enclosing WezTerm tab |
 | Rename WezTerm tab and active window header (empty name restores automatic title) | `Cmd+Shift+R` | `Cmd+Shift+R` renames the enclosing WezTerm tab and active window header |
+| Save WezTerm tabs, splits, and directories | `Cmd+Shift+S` | — |
+| Restore saved WezTerm tabs (pick the `default` workspace) | `Cmd+Shift+L` | — |
 | Search command history with fzf | `Ctrl+R` | `Ctrl+R` |
 | Insert a file path with fzf | `Ctrl+T` | `Ctrl+T` |
 | Search file contents and open a match in Vim | `Ctrl+G` | `Ctrl+G` |
@@ -31,6 +33,13 @@ Similarly use a number followed by `w`,`b` or `h`, `l` to jump by words or chara
 | Navigate to next/previous word | `Option+f`, `Option+b` | `Option+f`, `Option+b` |
 
 tmux's `Ctrl+B` is the default prefix: release it before pressing the next key. The split bindings are inspired by Terminator (`Ctrl+Shift+E` / `Ctrl+Shift+O`). Only the left Option key acts as Alt in WezTerm; the right Option key still types special characters.
+
+### Restoring WezTerm tabs after a restart
+
+WezTerm uses [resurrect.wezterm](https://github.com/MLFlexer/resurrect.wezterm), which WezTerm downloads on first launch.
+It saves the workspace (tabs, splits, working directories, and scrollback) every 5 minutes and on `Cmd+Shift+S`.
+After a restart, press `Cmd+Shift+L` and pick `default` to rebuild the tabs.
+Running programs are not restored; restart them by hand (for pi, run `pi -c` or `pi -r` in each pane).
 
 ### Finding and copying a file path
 
