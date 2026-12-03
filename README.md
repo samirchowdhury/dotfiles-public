@@ -39,7 +39,8 @@ tmux's `Ctrl+B` is the default prefix: release it before pressing the next key. 
 WezTerm uses [resurrect.wezterm](https://github.com/MLFlexer/resurrect.wezterm), which WezTerm downloads on first launch.
 It saves the workspace (tabs, splits, working directories, and scrollback) every 5 minutes and on `Cmd+Shift+S`.
 After a restart, press `Cmd+Shift+L` and pick `default` to rebuild the tabs.
-Running programs are not restored; restart them by hand (for pi, run `pi -c` or `pi -r` in each pane).
+Each agent pane resumes its exact session when the agent harness has the [WezTerm session restore](agent-integrations/WEZTERM-SESSION-RESTORE.md) integration.
+Other running programs are not restored; restart them by hand.
 
 ### Finding and copying a file path
 
