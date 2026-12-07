@@ -8,6 +8,8 @@ set termguicolors
 set background=dark
 packadd! rose-pine
 colorscheme rosepine_moon
+" Solid iris selection with dark text; the theme's Visual is nearly the same shade as diff line highlights.
+highlight Visual guibg=#c4a7e7 guifg=#232136
 
 set signcolumn=yes
 set updatetime=250

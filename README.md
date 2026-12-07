@@ -93,6 +93,7 @@ No keybinding is needed to turn this on; the diff includes committed feature-bra
 Changes update after about 250 ms of idle time.
 Deleted lines are marked beside surviving lines rather than displayed as text.
 Files absent from the base commit, including entirely new files, may not receive markers from GitGutter.
+Visual-mode selections use solid iris with dark text so they stay visible over diff highlights.
 
 In normal mode, press `\gd` to hide/show both signs and highlights for the current buffer.
 Here `\` is Vim's default leader key; press it and then `g`, `d` in sequence.
