@@ -84,6 +84,9 @@ config.keys = {
 	{ key = "e", mods = "CMD", action = act.SplitHorizontal({ domain = "CurrentPaneDomain" }) }, -- side by side
 	{ key = "o", mods = "CMD", action = act.SplitVertical({ domain = "CurrentPaneDomain" }) }, -- stacked
 	{ key = "w", mods = "CMD|SHIFT", action = act.CloseCurrentPane({ confirm = false }) }, -- close pane
+	-- Move the current tab; mirrors Ctrl+(Shift+)Tab for switching tabs.
+	{ key = "Tab", mods = "CTRL|ALT", action = act.MoveTabRelative(1) },
+	{ key = "Tab", mods = "CTRL|ALT|SHIFT", action = act.MoveTabRelative(-1) },
 	{
 		key = "s",
 		mods = "CMD|SHIFT",

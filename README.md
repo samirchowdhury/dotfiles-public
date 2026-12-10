@@ -20,6 +20,8 @@ Similarly use a number followed by `w`,`b` or `h`, `l` to jump by words or chara
 | Cycle panes | No default binding | `Ctrl+B`, then `O` |
 | Switch to last active pane | — | `Ctrl+B`, then `;` |
 | Close WezTerm tab | `Cmd+W` | `Cmd+W` closes the enclosing WezTerm tab |
+| Switch to next/previous WezTerm tab | `Ctrl+Tab`, `Ctrl+Shift+Tab` | Same keys switch the enclosing WezTerm tab |
+| Move WezTerm tab right/left (WezTerm can't drag tabs) | Left `Ctrl+Option+Tab`, Left `Ctrl+Option+Shift+Tab` | Same keys move the enclosing WezTerm tab |
 | Rename WezTerm tab and active window header (empty name restores automatic title) | `Cmd+Shift+R` | `Cmd+Shift+R` renames the enclosing WezTerm tab and active window header |
 | Save WezTerm tabs, splits, and directories | `Cmd+Shift+S` | — |
 | Restore saved WezTerm tabs (pick the `default` workspace) | `Cmd+Shift+L` | — |
