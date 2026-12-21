@@ -62,6 +62,8 @@ install_skill_creator
 
 link skills/eng-governance-review .agents/skills/eng-governance-review
 link skills/eng-governance-review .copilot/skills/eng-governance-review
+link skills/write-in-my-voice .agents/skills/write-in-my-voice
+link skills/write-in-my-voice .copilot/skills/write-in-my-voice
 
 install_vim_package "$HOME/.vim/pack/themes/start/rose-pine" colors/rosepine_moon.vim https://github.com/rose-pine/vim.git
 install_vim_package "$HOME/.vim/pack/dotfiles/start/fzf" plugin/fzf.vim https://github.com/junegunn/fzf.git

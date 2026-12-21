@@ -215,6 +215,15 @@ To remove the skill from the harnesses, remove those two user-level symlinks.
 No harness extensions, additional skill dependencies, or settings changes are required.
 Repository access may require an authenticated host CLI or a local checkout.
 
+## Writing in my voice
+
+[`VOICE.md`](VOICE.md) describes how I write technical prose.
+The [`write-in-my-voice` skill](skills/write-in-my-voice/SKILL.md) tells the agent to follow it when asked to write something in my voice.
+The skill reaches `VOICE.md` through a relative symlink in its directory, so edit the top-level file.
+
+The installer symlinks the skill into `~/.agents/skills/write-in-my-voice` for pi and `~/.copilot/skills/write-in-my-voice` for Copilot.
+In pi, run `/reload`, then ask for writing "in my voice" or use `/skill:write-in-my-voice`.
+
 ## Agent integrations
 
 The [agent integrations folder](agent-integrations/README.md) contains harness-neutral specifications and a shared setup workflow.
