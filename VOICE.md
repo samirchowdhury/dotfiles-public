@@ -120,3 +120,7 @@ Assignment alone is not authorship.
 AI-generated code does not establish that its description was AI-written.
 Uncertain samples should remain separate from the primary voice evidence.
 The private source archive, attribution labels, and coverage notes are intentionally kept outside this public repository.
+
+## Samir's opinions
+
+- Output, outcomes, and impact are subtly different. Outcomes relate to solving the end user/customer's pain point. Impact is a side product of outcome, and relates to how the organization benefits from delivering outcomes.
