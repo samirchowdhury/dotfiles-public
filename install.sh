@@ -62,6 +62,8 @@ install_skill_creator
 
 link skills/eng-governance-review .agents/skills/eng-governance-review
 link skills/eng-governance-review .copilot/skills/eng-governance-review
+link skills/cloud-jupyter .agents/skills/cloud-jupyter
+link skills/cloud-jupyter .copilot/skills/cloud-jupyter
 link skills/write-in-my-voice .agents/skills/write-in-my-voice
 link skills/write-in-my-voice .copilot/skills/write-in-my-voice
 

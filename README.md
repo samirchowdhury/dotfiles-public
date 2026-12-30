@@ -191,6 +191,22 @@ Before rerunning `./install.sh`, move the existing `~/.agents/skills/skill-creat
 Keep that backup until you have checked the new version and recovered any local edits.
 The Copilot link continues to point to the shared installation path.
 
+## Cloud Jupyter
+
+The [cloud-jupyter skill](skills/cloud-jupyter/SKILL.md) runs JupyterLab on a remote machine and forwards it over SSH to a local browser.
+The installer links it into `~/.agents/skills/cloud-jupyter` and `~/.copilot/skills/cloud-jupyter`.
+Run the installer once per checkout location on each machine, then pull changes and reload your agent's skills.
+To install just this skill in a fresh environment, run these commands from the repo root.
+
+```sh
+mkdir -p ~/.agents/skills
+ln -s "$PWD/skills/cloud-jupyter" ~/.agents/skills/cloud-jupyter
+```
+
+Save a notebook with `TODO:` in Markdown or `# TODO:` in Python and ask the agent to iterate.
+Each handoff includes the notebook URL and a separate link to the private login token file.
+The agent needs access to the notebook environment, port forwarding and private file links.
+
 ## Engineering governance review
 
 The repo's [`eng-governance-review` skill](skills/eng-governance-review/SKILL.md) uses its bundled [`ENG-GOVERNANCE-ONTOLOGY.md`](skills/eng-governance-review/references/ENG-GOVERNANCE-ONTOLOGY.md) as an internal lens for reviewing a feature branch, PR/MR, compare URL, or patch.
